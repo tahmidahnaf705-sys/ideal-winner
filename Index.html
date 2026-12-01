@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahnaf Tahmid — Student | Athlete | Aspiring Marine Officer</title>
+  <meta name="description" content="Personal portfolio of Ahnaf Tahmid — Class XI Science student at Rajshahi Cantonment Public School and College, football captain, table tennis player, and aspiring Marine Officer." />
+  <meta property="og:title" content="Ahnaf Tahmid — Student | Athlete | Aspiring Marine Officer" />
+  <meta property="og:description" content="Building my future, one achievement at a time. Outshine your past self." />
+  <meta property="og:type" content="website" />
+
+  <!-- Typography: Cormorant Garamond, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: '#060D19',
+            ocean: {
+              950: '#081222',
+              900: '#0B192E',
+              800: '#122645',
+              700: '#1B3763',
+            },
+            champagne: {
+              300: '#EAD8B1',
+              400: '#D8BE84',
+              500: '#C5A467',
+              600: '#A38348',
+            },
+            slateMuted: '#94A3B8',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-midnight: #060D19;
+      --bg-ocean: #0B192E;
+      --gold: #D8BE84;
+      --gold-muted: rgba(216, 190, 132, 0.22);
+    }
+
+    body {
+      background-color: var(--bg-midnight);
+      color: #F8FAFC;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Subtle nautical coordinate grid background */
+    .nautical-grid {
+      background-image:
+        linear-gradient(to right, rgba(216, 190, 132, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(216, 190, 132, 0.04) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+
+    /* Compass ring subtle rotation */
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .compass-spin {
+      animation: slowSpin 120s linear infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .compass-spin {
+        animation: none;
+      }
+      html {
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #060D19;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1B3763;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #C5A467;
+    }
+
+    .glass-card {
+      background: linear-gradient(145deg, rgba(18, 38, 69, 0.45) 0%, rgba(8, 18, 34, 0.85) 100%);
+      border: 1px solid rgba(216, 190, 132, 0.16);
+      backdrop-filter: blur(12px);
+    }
+
+    .glass-card:hover {
+      border-color: rgba(216, 190, 132, 0.42);
+    }
+
+    /* Accordion smooth height */
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s ease;
+    }
+    .accordion-content.open {
+      grid-template-rows: 1fr;
+    }
+    .accordion-inner {
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="nautical-grid antialiased selection:bg-champagne-400 selection:text-midnight">
+
+  <!-- Reading Progress Bar -->
+  <div id="reading-progress" class="fixed top-0 left-0 h-[2px] bg-gradient-to-r from-champagne-600 via-champagne-400 to-champagne-300 z-50 transition-all duration-150" style="width: 0%"></div>
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-40 bg-midnight/85 backdrop-blur-md border-b border-champagne-400/15">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne-400 rounded">
+        <span class="w-8 h-8 rounded-full border border-champagne-400/50 flex items-center justify-center text-champagne-400 group-hover:bg-champagne-400/10 transition">
+          <!-- Minimal Compass Icon -->
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+            <circle cx="12" cy="12" r="10" />
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+          </svg>
+        </span>
+        <div>
+          <span class="font-serif text-lg font-bold tracking-wider text-white block leading-none">AHNAF TAHMID</span>
+          <span class="font-mono text-[10px] tracking-widest text-champagne-400 uppercase">24.3745° N, 88.6042° E</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="#present" class="hover:text-champagne-400 transition">My Present</a>
+        <a href="#journey" class="hover:text-champagne-400 transition">My Journey</a>
+        <a href="#sports" class="hover:text-champagne-400 transition">Sports & Leadership</a>
+        <a href="#gallery" class="hover:text-champagne-400 transition">Gallery</a>
+        <a href="#future" class="hover:text-champagne-400 transition">My Future</a>
+        <a href="#contact" class="px-3.5 py-1.5 rounded-full border border-champagne-400/40 text-champagne-300 hover:bg-champagne-400 hover:text-midnight transition">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle Navigation Menu" class="md:hidden p-2 rounded-lg text-slate-200 hover:text-champagne-400 hover:bg-ocean-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne-400">
+        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-ocean-950 border-b border-champagne-400/20 px-4 pt-3 pb-5 space-y-2">
+      <a href="#present" class="mobile-nav-link block py-2 px-3 rounded-lg text-slate-200 hover:bg-ocean-800 hover:text-champagne-400">My Present — About & Education</a>
+      <a href="#journey" class="mobile-nav-link block py-2 px-3 rounded-lg text-slate-200 hover:bg-ocean-800 hover:text-champagne-400">My Journey — Achievements</a>
+      <a href="#sports" class="mobile-nav-link block py-2 px-3 rounded-lg text-slate-200 hover:bg-ocean-800 hover:text-champagne-400">Sports & Leadership</a>
+      <a href="#interests" class="mobile-nav-link block py-2 px-3 rounded-lg text-slate-200 hover:bg-ocean-800 hover:text-champagne-400">Interests & Personality</a>
+      <a href="#gallery" class="mobile-nav-link block py-2 px-3 rounded-lg text-slate-200 hover:bg-ocean-800 hover:text-champagne-400">Visual Gallery</a>
+      <a href="#future" class="mobile-nav-link block py-2 px-3 rounded-lg text-slate-200 hover:bg-ocean-800 hover:text-champagne-400">My Future — Marine Officer Vision</a>
+      <a href="#contact" class="mobile-nav-link block py-2 px-3 rounded-lg text-champagne-300 font-semibold hover:bg-ocean-800">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28 border-b border-champagne-400/15">
+      <!-- Decorative Horizon Glow & Compass SVG -->
+      <div class="pointer-events-none absolute -top-24 right-0 w-[520px] h-[520px] rounded-full bg-ocean-700/20 blur-3xl"></div>
+      <svg aria-hidden="true" class="pointer-events-none absolute -right-28 top-12 w-[480px] h-[480px] text-champagne-400/[0.05] compass-spin" viewBox="0 0 200 200" fill="none" stroke="currentColor">
+        <circle cx="100" cy="100" r="95" stroke-width="0.75" stroke-dasharray="4 4" />
+        <circle cx="100" cy="100" r="72" stroke-width="0.5" />
+        <line x1="100" y1="0" x2="100" y2="200" stroke-width="0.5" />
+        <line x1="0" y1="100" x2="200" y2="100" stroke-width="0.5" />
+        <polygon points="100,15 108,92 185,100 108,108 100,185 92,108 15,100 92,92" stroke-width="0.75" />
+      </svg>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- Left Narrative -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-ocean-900/90 border border-champagne-400/30">
+              <span class="w-2 h-2 rounded-full bg-champagne-400"></span>
+              <span class="font-mono text-xs tracking-widest uppercase text-champagne-300">
+                Student &nbsp;|&nbsp; Athlete &nbsp;|&nbsp; Aspiring Marine Officer
+              </span>
+            </div>
+
+            <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.05]">
+              AHNAF TAHMID
+            </h1>
+
+            <p class="text-xl sm:text-2xl font-serif italic text-champagne-300">
+              “Building my future, one achievement at a time.”
+            </p>
+
+            <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+              I am a 17-year-old Class XI Science student at <strong class="text-white font-semibold">Rajshahi Cantonment Public School and College</strong> in Rajshahi, Bangladesh—committed to steady academic growth, competitive football and table tennis, and charting a disciplined path toward becoming a Marine Officer.
+            </p>
+
+            <!-- Central Message Banner -->
+            <blockquote class="border-l-2 border-champagne-400 pl-4 py-1 text-slate-200 italic text-sm sm:text-base max-w-xl">
+              “I am not defined solely by where I stand today, but by the person I am determined to become.”
+            </blockquote>
+
+            <!-- Selected Highlights Strip -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
+              <div class="glass-card rounded-xl p-3.5">
+                <span class="font-mono text-[11px] uppercase tracking-wider text-champagne-400 block">Current Class</span>
+                <span class="text-white font-semibold text-sm mt-0.5 block">Class XI • Science (Tagar)</span>
+              </div>
+              <div class="glass-card rounded-xl p-3.5">
+                <span class="font-mono text-[11px] uppercase tracking-wider text-champagne-400 block">Athletics</span>
+                <span class="text-white font-semibold text-sm mt-0.5 block">Inter-Cantt Gold & Captain</span>
+              </div>
+              <div class="glass-card rounded-xl p-3.5 col-span-2 sm:col-span-1">
+                <span class="font-mono text-[11px] uppercase tracking-wider text-champagne-400 block">Personal Motto</span>
+                <span class="text-white font-semibold text-sm mt-0.5 block">OUTSHINE YOUR PAST SELF</span>
+              </div>
+            </div>
+
+            <!-- Action Controls -->
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#present" class="px-6 py-3 rounded-lg bg-champagne-400 text-midnight font-semibold text-sm hover:bg-champagne-300 transition shadow-lg shadow-champagne-400/10">
+                Explore My Journey
+              </a>
+              <a href="#journey" class="px-6 py-3 rounded-lg border border-champagne-400/40 text-white font-medium text-sm hover:bg-ocean-800/70 transition">
+                View Achievements
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Portrait Card -->
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="relative max-w-sm w-full">
+              <div class="absolute -inset-2 rounded-2xl border border-champagne-400/25 translate-x-2 translate-y-2 pointer-events-none"></div>
+              <figure class="relative rounded-2xl overflow-hidden bg-ocean-900 border border-champagne-400/30 shadow-2xl">
+                <img
+                  src="IMG-20261020-WA0151.jpg"
+                  alt="Portrait of Ahnaf Tahmid standing against historic terracotta brickwork"
+                  class="w-full h-auto object-cover aspect-[4/5] block"
+                />
+                <figcaption class="p-4 bg-gradient-to-t from-midnight via-midnight/95 to-midnight/80 border-t border-champagne-400/20 flex items-center justify-between">
+                  <div>
+                    <p class="text-xs font-mono uppercase tracking-widest text-champagne-400">Personal Motto</p>
+                    <p class="text-sm font-semibold text-white tracking-wide">OUTSHINE YOUR PAST SELF.</p>
+                  </div>
+                  <span class="text-xs font-mono text-slate-400">Rajshahi, BD</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIMENSION 1: MY PRESENT (About Me & Education) -->
+    <section id="present" class="py-20 border-b border-champagne-400/15">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12">
+          <span class="font-mono text-xs uppercase tracking-[0.25em] text-champagne-400">Dimension 01 — My Present</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Who I Am Today</h2>
+          <p class="text-slate-400 mt-2 max-w-2xl">Grounded in academic discipline at Rajshahi Cantonment Public School and College while developing character, resilience, and leadership.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- Section 1: About Me -->
+          <article class="glass-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-mono bg-ocean-800 text-champagne-300 border border-champagne-400/20">01 / About Me</span>
+                <span class="text-xs font-mono text-slate-400">Age 17 • Rajshahi</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-white mb-3">Student Identity & Core Values</h3>
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                I am <strong class="text-white">Ahnaf Tahmid</strong>, currently studying in Class XI (Section: Tagar, Group: Science, Roll: 320) at Rajshahi Cantonment Public School and College. My goal is to grow into a well-rounded individual—balancing classroom focus with athletic commitment and self-discipline.
+              </p>
+
+              <!-- Progressive Disclosure Details -->
+              <div id="about-details" class="accordion-content mt-4">
+                <div class="accordion-inner space-y-4 pt-2 border-t border-champagne-400/15">
+                  <div class="grid grid-cols-2 gap-3 text-sm">
+                    <div class="bg-ocean-950/80 p-3 rounded-lg border border-white/5">
+                      <span class="text-slate-400 text-xs block">Full Name</span>
+                      <span class="text-white font-medium">Ahnaf Tahmid</span>
+                    </div>
+                    <div class="bg-ocean-950/80 p-3 rounded-lg border border-white/5">
+                      <span class="text-slate-400 text-xs block">Location</span>
+                      <span class="text-white font-medium">Rajshahi, Bangladesh</span>
+                    </div>
+                    <div class="bg-ocean-950/80 p-3 rounded-lg border border-white/5">
+                      <span class="text-slate-400 text-xs block">Academic Group</span>
+                      <span class="text-white font-medium">Science (Class XI)</span>
+                    </div>
+                    <div class="bg-ocean-950/80 p-3 rounded-lg border border-white/5">
+                      <span class="text-slate-400 text-xs block">Section & Roll</span>
+                      <span class="text-white font-medium">Tagar • Roll 320</span>
+                    </div>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-mono uppercase tracking-wider text-champagne-400 mb-2">Core Values</h4>
+                    <div class="flex flex-wrap gap-2">
+                      <span class="px-3 py-1 rounded-md bg-ocean-800/80 text-xs text-slate-200 border border-champagne-400/20">Integrity</span>
+                      <span class="px-3 py-1 rounded-md bg-ocean-800/80 text-xs text-slate-200 border border-champagne-400/20">Perseverance</span>
+                      <span class="px-3 py-1 rounded-md bg-ocean-800/80 text-xs text-slate-200 border border-champagne-400/20">Responsibility</span>
+                      <span class="px-3 py-1 rounded-md bg-ocean-800/80 text-xs text-slate-200 border border-champagne-400/20">Teamwork</span>
+                      <span class="px-3 py-1 rounded-md bg-ocean-800/80 text-xs text-slate-200 border border-champagne-400/20">Continuous Improvement</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              data-accordion-target="about-details"
+              aria-expanded="false"
+              class="accordion-toggle mt-6 inline-flex items-center gap-2 text-sm font-semibold text-champagne-400 hover:text-champagne-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne-400 rounded"
+            >
+              <span class="toggle-label">View Full Profile & Values</span>
+              <svg class="w-4 h-4 transition-transform duration-200 toggle-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+          </article>
+
+          <!-- Section 2: Education -->
+          <article class="glass-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-mono bg-ocean-800 text-champagne-300 border border-champagne-400/20">02 / Education</span>
+                <span class="text-xs font-mono text-slate-400">Academic Path</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-white mb-3">Educational Journey</h3>
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                From early foundational schooling at <strong class="text-white">Paramount School and College</strong> to higher secondary Science studies at <strong class="text-white">Rajshahi Cantonment Public School and College</strong>, my academic journey is built on steady curiosity.
+              </p>
+
+              <!-- Progressive Disclosure Details -->
+              <div id="education-details" class="accordion-content mt-4">
+                <div class="accordion-inner space-y-4 pt-2 border-t border-champagne-400/15">
+                  <ol class="relative border-l border-champagne-400/40 ml-2 space-y-4 py-1">
+                    <li class="pl-5 relative">
+                      <span class="w-2.5 h-2.5 rounded-full bg-champagne-400 absolute -left-[5.5px] top-1.5"></span>
+                      <span class="font-mono text-xs text-champagne-400">Class VII – Class XI (Present)</span>
+                      <h4 class="text-white font-semibold text-sm">Rajshahi Cantonment Public School and College</h4>
+                      <p class="text-slate-400 text-xs mt-0.5">Group: Science • Section: Tagar • Roll: 320</p>
+                    </li>
+                    <li class="pl-5 relative">
+                      <span class="w-2.5 h-2.5 rounded-full bg-slate-500 absolute -left-[5.5px] top-1.5"></span>
+                      <span class="font-mono text-xs text-slate-400">Nursery – Class VI</span>
+                      <h4 class="text-white font-semibold text-sm">Paramount School and College</h4>
+                      <p class="text-slate-400 text-xs mt-0.5">Foundational primary and junior school education.</p>
+                    </li>
+                  </ol>
+
+                  <div>
+                    <h4 class="text-xs font-mono uppercase tracking-wider text-champagne-400 mb-2">Favourite Subjects</h4>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                      <div class="bg-ocean-950/90 border border-champagne-400/20 rounded-lg p-2.5 text-center text-xs font-semibold text-white">Physics</div>
+                      <div class="bg-ocean-950/90 border border-champagne-400/20 rounded-lg p-2.5 text-center text-xs font-semibold text-white">Mathematics</div>
+                      <div class="bg-ocean-950/90 border border-champagne-400/20 rounded-lg p-2.5 text-center text-xs font-semibold text-white">Bangla</div>
+                      <div class="bg-ocean-950/90 border border-champagne-400/20 rounded-lg p-2.5 text-center text-xs font-semibold text-white">English</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              data-accordion-target="education-details"
+              aria-expanded="false"
+              class="accordion-toggle mt-6 inline-flex items-center gap-2 text-sm font-semibold text-champagne-400 hover:text-champagne-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne-400 rounded"
+            >
+              <span class="toggle-label">Explore Institutions & Subjects</span>
+              <svg class="w-4 h-4 transition-transform duration-200 toggle-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIMENSION 2: MY JOURNEY (Section 3: Achievements Showcase) -->
+    <section id="journey" class="py-20 border-b border-champagne-400/15 bg-ocean-950/40">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-[0.25em] text-champagne-400">Dimension 02 — My Journey</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">03 / Achievements & Honors</h2>
+            <p class="text-slate-400 mt-2 max-w-2xl">Verified athletic honors in football and table tennis alongside regional academic recognition.</p>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div role="tablist" aria-label="Achievement Categories" class="inline-flex flex-wrap gap-2 bg-ocean-900/90 p-1.5 rounded-xl border border-champagne-400/20">
+            <button type="button" role="tab" aria-selected="true" data-ach-filter="all" class="ach-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-champagne-400 text-midnight transition">All Honors</button>
+            <button type="button" role="tab" aria-selected="false" data-ach-filter="football" class="ach-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition">Football</button>
+            <button type="button" role="tab" aria-selected="false" data-ach-filter="table-tennis" class="ach-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition">Table Tennis</button>
+            <button type="button" role="tab" aria-selected="false" data-ach-filter="academic" class="ach-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition">Academic & Summit</button>
+          </div>
+        </div>
+
+        <!-- Achievement Cards Grid -->
+        <div id="achievements-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Card 1: Senior Inter-house Football Champion -->
+          <article data-ach-category="football" class="ach-card glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative h-56 bg-ocean-900 overflow-hidden">
+              <img src="IMG-20250225-WA0165.jpg" alt="Ahnaf Tahmid holding the Senior Inter-house Football Champion trophy and gold medal with Team Tista" class="w-full h-full object-cover object-top" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-midnight/85 border border-champagne-400/40 text-champagne-300 font-mono text-[11px] uppercase">Football • Gold Medal</span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-white">Senior Inter-house Football Champion</h3>
+                <p class="text-xs font-mono text-champagne-400 mt-1">Rajshahi Cantonment Public School & College • Team Tista</p>
+                <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                  Won the championship title and gold medal competing with Team Tista in the Senior Inter-house Football Tournament.
+                </p>
+              </div>
+              <button type="button" data-lightbox-src="IMG-20250225-WA0165.jpg" data-lightbox-caption="Senior Inter-house Football Tournament Champion & Gold Medalist with Team Tista at Rajshahi Cantonment Public School and College." class="mt-4 text-left text-xs font-semibold text-champagne-400 hover:text-champagne-300 inline-flex items-center gap-1.5">
+                <span>Inspect Trophy Photo</span>
+                <span>→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2: Inter-Cantonment Football Gold & Runner-Up -->
+          <article data-ach-category="football" class="ach-card glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative h-56 bg-ocean-900 overflow-hidden">
+              <img src="IMG-20241104-WA0325.jpg" alt="Ahnaf Tahmid in RAJCPSC jersey holding Inter-Cantonment Football Championship trophy" class="w-full h-full object-cover object-top" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-midnight/85 border border-champagne-400/40 text-champagne-300 font-mono text-[11px] uppercase">Football • Inter-Cantonment</span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-white">Inter-Cantonment Football Honors</h3>
+                <p class="text-xs font-mono text-champagne-400 mt-1">Gold Medalist & Two-Time Runner-Up</p>
+                <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                  Earned an Inter-Cantonment Football gold medal alongside two runner-up finishes representing the institution in inter-cantonment competition.
+                </p>
+              </div>
+              <button type="button" data-lightbox-src="IMG-20241104-WA0325.jpg" data-lightbox-caption="Inter-Cantonment Football Competition — Champion Trophy in RAJCPSC kit." class="mt-4 text-left text-xs font-semibold text-champagne-400 hover:text-champagne-300 inline-flex items-center gap-1.5">
+                <span>Inspect Trophy Photo</span>
+                <span>→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3: Junior Division Champion & Top Scorer -->
+          <article data-ach-category="football" class="ach-card glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="relative h-56 bg-ocean-900 overflow-hidden">
+              <img src="IMG_20241123_210706_573.jpg" alt="Ahnaf Tahmid with Junior Division Inter-house Football Champion trophy at Paramount School and College" class="w-full h-full object-cover object-top" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-midnight/85 border border-champagne-400/40 text-champagne-300 font-mono text-[11px] uppercase">Football • Champion & Top Scorer</span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-white">Junior Division Champion & Top Scorer</h3>
+                <p class="text-xs font-mono text-champagne-400 mt-1">Paramount School and College • Class V</p>
+                <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                  Awarded both Champion and Top Scorer honors in the Junior Division Inter-house Football Tournament during Class V.
+                </p>
+              </div>
+              <button type="button" data-lightbox-src="IMG_20241123_210706_573.jpg" data-lightbox-caption="Junior Division Inter-house Football Tournament Champion & Top Scorer at Paramount School and College (Class V)." class="mt-4 text-left text-xs font-semibold text-champagne-400 hover:text-champagne-300 inline-flex items-center gap-1.5">
+                <span>Inspect Trophy Photo</span>
+                <span>→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 4: Inter-Cantonment Table Tennis Runner-Up -->
+          <article data-ach-category="table-tennis" class="ach-card glass-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-ocean-800 border border-champagne-400/30 flex items-center justify-center text-champagne-400 mb-4">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <circle cx="12" cy="8" r="5" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 13l-2 8 5-3 5 3-2-8" />
+                </svg>
+              </div>
+              <span class="font-mono text-[11px] uppercase tracking-wider text-champagne-400">Table Tennis • Inter-Cantonment</span>
+              <h3 class="font-serif text-xl font-bold text-white mt-1">Inter-Cantonment Table Tennis Runner-Up</h3>
+              <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                Secured the Runner-up position at the Inter-Cantonment Table Tennis Tournament through disciplined rallies and doubles coordination.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-white/10 text-xs font-mono text-slate-400">Silver Distinction</div>
+          </article>
+
+          <!-- Card 5: Inter-house Table Tennis Runner-Up -->
+          <article data-ach-category="table-tennis" class="ach-card glass-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-ocean-800 border border-champagne-400/30 flex items-center justify-center text-champagne-400 mb-4">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <circle cx="12" cy="8" r="5" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 13l-2 8 5-3 5 3-2-8" />
+                </svg>
+              </div>
+              <span class="font-mono text-[11px] uppercase tracking-wider text-champagne-400">Table Tennis • Inter-House</span>
+              <h3 class="font-serif text-xl font-bold text-white mt-1">Inter-House Table Tennis Runner-Up</h3>
+              <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                Finished as Runner-up in the Inter-house Table Tennis Tournament, competing against top house contenders.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-white/10 text-xs font-mono text-slate-400">Silver Distinction</div>
+          </article>
+
+          <!-- Card 6: National Nature Summit (Separate Academic Recognition) -->
+          <article data-ach-category="academic" class="ach-card glass-card rounded-2xl p-6 flex flex-col justify-between border-champagne-400/35">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-champagne-400/15 border border-champagne-400/40 flex items-center justify-center text-champagne-300 mb-4">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.9L12 3z" />
+                </svg>
+              </div>
+              <span class="font-mono text-[11px] uppercase tracking-wider text-champagne-300">Academic & Environmental Recognition</span>
+              <h3 class="font-serif text-xl font-bold text-white mt-1">National Nature Summit — Regional Winner</h3>
+              <p class="text-xs font-mono text-slate-400 mt-1">Organized by Notre Dame College</p>
+              <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                Member of the winning group at the regional round of the National Nature Summit organized by Notre Dame College, receiving an official crest as part of the winning group. Also an active participant in additional academic competitions.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-white/10 text-xs font-mono text-champagne-400">Winning Group Crest Recipient</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SPORTS & LEADERSHIP SHOWCASE -->
+    <section id="sports" class="py-20 border-b border-champagne-400/15">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <span class="font-mono text-xs uppercase tracking-[0.25em] text-champagne-400">04 / Athletics & Command</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Sports & Leadership</h2>
+          <p class="text-slate-400 mt-2 max-w-2xl">Discipline learned on the pitch and court—leading teammates under pressure, adapting tactics, and maintaining physical readiness.</p>
+        </div>
+
+        <!-- Interactive Discipline Selector -->
+        <div class="flex flex-wrap gap-2 mb-8" role="tablist" aria-label="Sports and Leadership Subsections">
+          <button type="button" role="tab" aria-selected="true" data-sport-tab="football" class="sport-tab-btn px-4 py-2 rounded-lg text-sm font-semibold bg-champagne-400 text-midnight transition">Football (Primary)</button>
+          <button type="button" role="tab" aria-selected="false" data-sport-tab="table-tennis" class="sport-tab-btn px-4 py-2 rounded-lg text-sm font-semibold bg-ocean-900 text-slate-300 border border-champagne-400/20 hover:text-white transition">Table Tennis</button>
+          <button type="button" role="tab" aria-selected="false" data-sport-tab="fitness" class="sport-tab-btn px-4 py-2 rounded-lg text-sm font-semibold bg-ocean-900 text-slate-300 border border-champagne-400/20 hover:text-white transition">Athletics & Fitness</button>
+          <button type="button" role="tab" aria-selected="false" data-sport-tab="leadership" class="sport-tab-btn px-4 py-2 rounded-lg text-sm font-semibold bg-ocean-900 text-slate-300 border border-champagne-400/20 hover:text-white transition">Teamwork & Leadership</button>
+        </div>
+
+        <!-- Panel 1: Football (Featured) -->
+        <div id="sport-panel-football" class="sport-panel glass-card rounded-2xl p-6 sm:p-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 space-y-5">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-champagne-400/15 border border-champagne-400/30 text-champagne-300 text-xs font-mono">
+                Primary Sport • Inter-Cantonment Team Captain
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">Attacking Versatility & On-Field Captaincy</h3>
+              <p class="text-slate-300 leading-relaxed">
+                Football is my primary sport and my clearest proving ground for composure, spatial awareness, and collective accountability. Having captained an inter-cantonment football team, I focus on organizing transitions, encouraging teammates, and adapting to the flow of each match.
+              </p>
+
+              <div>
+                <h4 class="text-xs font-mono uppercase tracking-wider text-champagne-400 mb-3">Tactical Positions</h4>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <div class="bg-ocean-950/90 border border-champagne-400/25 rounded-xl p-3.5">
+                    <span class="font-mono text-xs text-champagne-400 block">01</span>
+                    <span class="text-white font-semibold text-sm">Striker</span>
+                    <p class="text-slate-400 text-xs mt-1">Finishing in the box and leading the front press.</p>
+                  </div>
+                  <div class="bg-ocean-950/90 border border-champagne-400/25 rounded-xl p-3.5">
+                    <span class="font-mono text-xs text-champagne-400 block">02</span>
+                    <span class="text-white font-semibold text-sm">Winger</span>
+                    <p class="text-slate-400 text-xs mt-1">Stretching defensive lines with pace and wide delivery.</p>
+                  </div>
+                  <div class="bg-ocean-950/90 border border-champagne-400/25 rounded-xl p-3.5">
+                    <span class="font-mono text-xs text-champagne-400 block">03</span>
+                    <span class="text-white font-semibold text-sm">Central Attacking Midfielder</span>
+                    <p class="text-slate-400 text-xs mt-1">Linking midfield possession with decisive forward passes.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5">
+              <figure class="rounded-xl overflow-hidden border border-champagne-400/25 bg-ocean-900">
+                <img src="IMG-20251224-WA0232.jpg" alt="Ahnaf Tahmid dribbling a football during a sunset turf match" class="w-full h-80 object-cover block" />
+                <figcaption class="p-3.5 text-xs text-slate-300 bg-midnight/90 border-t border-champagne-400/15 flex items-center justify-between">
+                  <span>In possession during turf match play</span>
+                  <button type="button" data-lightbox-src="IMG-20251224-WA0232.jpg" data-lightbox-caption="Football match action — dribbling in possession at dusk." class="text-champagne-400 font-semibold hover:underline">Enlarge</button>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Table Tennis -->
+        <div id="sport-panel-table-tennis" class="sport-panel hidden glass-card rounded-2xl p-6 sm:p-8">
+          <div class="max-w-3xl space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-ocean-800 border border-champagne-400/25 text-champagne-300 text-xs font-mono">Doubles Strategy & Reflexes</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">Table Tennis & Doubles Coordination</h3>
+            <p class="text-slate-300 leading-relaxed">
+              Alongside football, I compete in table tennis—with a strong focus on <strong class="text-white">doubles play</strong>. Doubles demands rapid communication, synchronized footwork, and trust between partners. I regularly take initiative in planning point strategies and coordinating defensive positioning with my partner, earning Runner-up honors at both Inter-house and Inter-cantonment levels.
+            </p>
+          </div>
+        </div>
+
+        <!-- Panel 3: Athletics & Fitness -->
+        <div id="sport-panel-fitness" class="sport-panel hidden glass-card rounded-2xl p-6 sm:p-8">
+          <div class="max-w-3xl space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-ocean-800 border border-champagne-400/25 text-champagne-300 text-xs font-mono">Physical Conditioning</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">Athletics & Gym Training</h3>
+            <p class="text-slate-300 leading-relaxed">
+              I regularly participate in athletics and structured gym training to build stamina, strength, and physical resilience. Maintaining peak fitness supports both my competitive sports performance and the physical readiness required for a future maritime career.
+            </p>
+          </div>
+        </div>
+
+        <!-- Panel 4: Teamwork & Leadership -->
+        <div id="sport-panel-leadership" class="sport-panel hidden glass-card rounded-2xl p-6 sm:p-8">
+          <div class="max-w-3xl space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-ocean-800 border border-champagne-400/25 text-champagne-300 text-xs font-mono">Captaining & Collaboration</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">Leadership Through Responsibility & Adaptability</h3>
+            <p class="text-slate-300 leading-relaxed">
+              Whether captaining an inter-cantonment football squad, coordinating defensive rotations in doubles table tennis, or collaborating with teammates during the National Nature Summit regional round, my leadership approach centers on listening, staying adaptable under pressure, and setting a dependable example.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: INTERESTS & PERSONALITY -->
+    <section id="interests" class="py-20 border-b border-champagne-400/15 bg-ocean-950/30">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12">
+          <span class="font-mono text-xs uppercase tracking-[0.25em] text-champagne-400">05 / Character & Curiosity</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Interests & Personality</h2>
+          <p class="text-slate-400 mt-2 max-w-2xl">Driven by a desire to outshine my past self—combining physical training, unconventional skills, and continuous self-discovery.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Personality Traits & Driving Motivation -->
+          <div class="lg:col-span-6 glass-card rounded-2xl p-6 sm:p-8 space-y-6">
+            <div>
+              <h3 class="font-serif text-2xl font-bold text-white">Mindset & Driving Motivation</h3>
+              <p class="text-slate-300 text-sm sm:text-base mt-3 leading-relaxed">
+                I view personal growth as a lifelong process. One of my strongest motivations is the fear of never becoming the best version of myself or fully unlocking my potential—pushing me to become better today than I was yesterday.
+              </p>
+            </div>
+
+            <div>
+              <span class="text-xs font-mono uppercase tracking-wider text-champagne-400 block mb-2.5">Defining Traits</span>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3.5 py-1.5 rounded-full bg-ocean-800 text-white text-xs font-medium border border-champagne-400/25">Ambitious</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-ocean-800 text-white text-xs font-medium border border-champagne-400/25">Curious</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-ocean-800 text-white text-xs font-medium border border-champagne-400/25">Determined</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-ocean-800 text-white text-xs font-medium border border-champagne-400/25">Athletic</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-ocean-800 text-white text-xs font-medium border border-champagne-400/25">Hopeful</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-champagne-400/20 text-champagne-300 text-xs font-semibold border border-champagne-400/40">Adaptable (Core Soft Skill)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hobbies Grid -->
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="glass-card rounded-2xl p-5">
+              <span class="font-mono text-xs text-champagne-400">Hobby 01</span>
+              <h4 class="font-serif text-xl font-bold text-white mt-1">Gym Training</h4>
+              <p class="text-slate-300 text-sm mt-2 leading-relaxed">Consistent strength and conditioning workouts focused on discipline, focus, and physical endurance.</p>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+              <span class="font-mono text-xs text-champagne-400">Hobby 02</span>
+              <h4 class="font-serif text-xl font-bold text-white mt-1">Performing Magic Tricks</h4>
+              <p class="text-slate-300 text-sm mt-2 leading-relaxed">Practicing sleight-of-hand and presentation skills that sharpen focus, dexterity, and audience awareness.</p>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+              <span class="font-mono text-xs text-champagne-400">Hobby 03</span>
+              <h4 class="font-serif text-xl font-bold text-white mt-1">Unconventional Skills</h4>
+              <p class="text-slate-300 text-sm mt-2 leading-relaxed">Enjoying the challenge of learning unique, offbeat abilities from scratch through patience and repetition.</p>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+              <span class="font-mono text-xs text-champagne-400">Hobby 04</span>
+              <h4 class="font-serif text-xl font-bold text-white mt-1">Personal Development</h4>
+              <p class="text-slate-300 text-sm mt-2 leading-relaxed">Exploring habits, mindset frameworks, and self-reflection to steadily outshine my past self.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISUAL GALLERY SECTION -->
+    <section id="gallery" class="py-20 border-b border-champagne-400/15">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-[0.25em] text-champagne-400">Visual Archive</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Personal Gallery</h2>
+            <p class="text-slate-400 mt-2 max-w-2xl">Authentic moments from portraits, football matches, and tournament victories. Click any photograph to inspect in full resolution.</p>
+          </div>
+        </div>
+
+        <!-- 7 Gallery Categories Filter -->
+        <div role="tablist" aria-label="Gallery Categories" class="flex flex-wrap gap-2 mb-8">
+          <button type="button" role="tab" aria-selected="true" data-gal-filter="all" class="gal-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-champagne-400 text-midnight transition">All Photos (5)</button>
+          <button type="button" role="tab" aria-selected="false" data-gal-filter="Portraits" class="gal-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-ocean-900 text-slate-300 border border-champagne-400/20 hover:text-white transition">Portraits</button>
+          <button type="button" role="tab" aria-selected="false" data-gal-filter="Football" class="gal-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-ocean-900 text-slate-300 border border-champagne-400/20 hover:text-white transition">Football</button>
+          <button type="button" role="tab" aria-selected="false" data-gal-filter="Achievements and medals" class="gal-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-ocean-900 text-slate-300 border border-champagne-400/20 hover:text-white transition">Achievements & Medals</button>
+          <button type="button" role="tab" aria-selected="false" data-gal-filter="Table tennis" class="gal-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-ocean-900 text-slate-300 border border-champagne-400/20 hover:text-white transition">Table Tennis</button>
+          <button type="button" role="tab" aria-selected="false" data-gal-filter="School life" class="gal-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-ocean-900 text-slate-300 border border-champagne-400/20 hover:text-white transition">School Life</button>
+          <button type="button" role="tab" aria-selected="false" data-gal-filter="Personal interests" class="gal-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-ocean-900 text-slate-300 border border-champagne-400/20 hover:text-white transition">Personal Interests</button>
+          <button type="button" role="tab" aria-selected="false" data-gal-filter="Special memories" class="gal-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-ocean-900 text-slate-300 border border-champagne-400/20 hover:text-white transition">Special Memories</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <!-- Empty Category State (when user filters a skipped category) -->
+        <div id="gallery-empty-state" class="hidden glass-card rounded-2xl p-8 text-center">
+          <p class="font-serif text-xl text-white">No photographs uploaded in this category yet.</p>
+          <p class="text-slate-400 text-sm mt-1">Only authentic personal photographs are displayed—no stock images are used as substitutes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIMENSION 3: MY FUTURE (Section 6: Future Aspirations — Prominent Maritime Theme) -->
+    <section id="future" class="relative py-24 border-b border-champagne-400/15 overflow-hidden bg-gradient-to-b from-midnight via-ocean-950 to-midnight">
+      <!-- Subtle Nautical Route SVG -->
+      <svg aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full opacity-20" viewBox="0 0 1200 600" fill="none">
+        <path d="M-50 480 Q 320 360, 620 420 T 1260 220" stroke="#D8BE84" stroke-width="1.2" stroke-dasharray="6 8" />
+        <circle cx="320" cy="395" r="4" fill="#D8BE84" />
+        <circle cx="620" cy="420" r="4" fill="#D8BE84" />
+        <circle cx="940" cy="315" r="4" fill="#D8BE84" />
+        <!-- Horizon line -->
+        <line x1="0" y1="520" x2="1200" y2="520" stroke="#D8BE84" stroke-opacity="0.25" stroke-width="1" />
+      </svg>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-3xl mb-14">
+          <span class="font-mono text-xs uppercase tracking-[0.25em] text-champagne-400">Dimension 03 — My Future</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white mt-2">06 / Charting a Course Toward the Open Ocean</h2>
+          <p class="font-serif italic text-xl sm:text-2xl text-champagne-300 mt-3">
+            “Exploring the world, one voyage at a time.”
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Career Ambition: Aspiring Marine Officer -->
+          <div class="lg:col-span-7 glass-card rounded-2xl p-6 sm:p-8 space-y-5">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-ocean-800 border border-champagne-400/35 text-champagne-300 text-xs font-mono">
+              Current Career Ambition • Aspiring Student
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">Aspiring Marine Officer</h3>
+            <p class="text-slate-300 leading-relaxed">
+              As a Class XI Science student, my current career ambition is to prepare for and pursue a profession as a <strong class="text-white">Marine Officer</strong>. I am drawn to the maritime profession because it unites high operational responsibility, international exposure, continuous professional challenge, and the opportunity to explore different parts of the world through ocean voyages.
+            </p>
+            <p class="text-slate-300 leading-relaxed">
+              My ten-year vision is to build the academic foundation, physical conditioning, and personal discipline required to earn my place at sea—growing steadily in capability while experiencing the world one voyage at a time.
+            </p>
+            <div class="p-4 rounded-xl bg-ocean-950/90 border border-champagne-400/20 text-xs text-slate-300 flex items-start gap-3">
+              <span class="text-champagne-400 font-mono font-bold mt-0.5">NOTE</span>
+              <span>I am currently a higher secondary student preparing for this path and do not hold existing maritime qualifications or seagoing officer experience.</span>
+            </div>
+          </div>
+
+          <!-- Three Major Life Goals -->
+          <div class="lg:col-span-5 glass-card rounded-2xl p-6 sm:p-8 space-y-5">
+            <span class="font-mono text-xs uppercase tracking-wider text-champagne-400 block">Ten-Year Compass</span>
+            <h3 class="font-serif text-2xl font-bold text-white">Three Major Life Goals</h3>
+
+            <ol class="space-y-4">
+              <li class="p-4 rounded-xl bg-ocean-950/80 border border-white/10">
+                <span class="font-mono text-xs text-champagne-400 block">01 • Gratitude & Duty</span>
+                <p class="text-white font-medium text-sm sm:text-base mt-1">
+                  Provide my parents with financial security and allow them to retire comfortably.
+                </p>
+              </li>
+              <li class="p-4 rounded-xl bg-ocean-950/80 border border-white/10">
+                <span class="font-mono text-xs text-champagne-400 block">02 • Foundation</span>
+                <p class="text-white font-medium text-sm sm:text-base mt-1">
+                  Build a healthy, loving, and supportive family.
+                </p>
+              </li>
+              <li class="p-4 rounded-xl bg-ocean-950/80 border border-white/10">
+                <span class="font-mono text-xs text-champagne-400 block">03 • Balance</span>
+                <p class="text-white font-medium text-sm sm:text-base mt-1">
+                  Live peacefully, with both my mind and body fulfilled.
+                </p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="font-mono text-xs uppercase tracking-[0.25em] text-champagne-400">Connect</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Get in Touch</h2>
+        <p class="text-slate-400 mt-2 max-w-xl mx-auto">
+          Based in Rajshahi, Bangladesh. Feel free to reach out directly by phone or connect on Instagram.
+        </p>
+
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 text-left max-w-2xl mx-auto">
+          <!-- Personal Phone Number -->
+          <div class="glass-card rounded-2xl p-5 flex flex-col justify-between gap-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-ocean-800 border border-champagne-400/30 flex items-center justify-center text-champagne-400 shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                </svg>
+              </div>
+              <div>
+                <span class="font-mono text-[11px] uppercase tracking-wider text-champagne-400 block">Personal Number</span>
+                <a href="tel:+8801756393447" class="text-white font-semibold text-base hover:text-champagne-300 transition block mt-0.5">
+                  01756393447
+                </a>
+                <span class="text-xs text-slate-400 block mt-0.5">+880 1756-393447 (Bangladesh)</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 pt-2 border-t border-white/10">
+              <a href="tel:+8801756393447" class="flex-1 text-center py-2 px-3 rounded-lg bg-champagne-400 text-midnight font-semibold text-xs hover:bg-champagne-300 transition">
+                Call Now
+              </a>
+              <button type="button" id="copy-phone-btn" data-phone="01756393447" class="py-2 px-3 rounded-lg bg-ocean-800 border border-champagne-400/25 text-slate-200 font-medium text-xs hover:text-white hover:border-champagne-400/50 transition">
+                Copy
+              </button>
+            </div>
+          </div>
+
+          <!-- Instagram Link -->
+          <div class="glass-card rounded-2xl p-5 flex flex-col justify-between gap-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-ocean-800 border border-champagne-400/30 flex items-center justify-center text-champagne-400 shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </div>
+              <div>
+                <span class="font-mono text-[11px] uppercase tracking-wider text-champagne-400 block">Instagram</span>
+                <a href="https://www.instagram.com/vhn4f._?lqvp=YmEyZXczYmN1Y24w" target="_blank" rel="noopener noreferrer" class="text-white font-semibold text-base hover:text-champagne-300 transition block mt-0.5">
+                  @vhn4f._
+                </a>
+                <span class="text-xs text-slate-400 block mt-0.5">Direct Social Profile</span>
+              </div>
+            </div>
+            <div class="pt-2 border-t border-white/10">
+              <a href="https://www.instagram.com/vhn4f._?lqvp=YmEyZXczYmN1Y24w" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-2 px-3 rounded-lg bg-ocean-800 border border-champagne-400/35 text-champagne-300 font-semibold text-xs hover:bg-champagne-400 hover:text-midnight transition">
+                Open Instagram Profile ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-ocean-950 border-t border-champagne-400/20 py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
+        <div>
+          <p class="font-serif text-2xl font-bold text-white tracking-wide">AHNAF TAHMID</p>
+          <p class="font-mono text-xs uppercase tracking-widest text-champagne-400 mt-1">OUTSHINE YOUR PAST SELF.</p>
+        </div>
+
+        <nav aria-label="Footer Navigation" class="flex flex-wrap gap-5 text-xs sm:text-sm text-slate-400">
+          <a href="#present" class="hover:text-champagne-400 transition">My Present</a>
+          <a href="#journey" class="hover:text-champagne-400 transition">Achievements</a>
+          <a href="#sports" class="hover:text-champagne-400 transition">Sports & Leadership</a>
+          <a href="#interests" class="hover:text-champagne-400 transition">Interests</a>
+          <a href="#gallery" class="hover:text-champagne-400 transition">Gallery</a>
+          <a href="#future" class="hover:text-champagne-400 transition">My Future</a>
+          <a href="#contact" class="hover:text-champagne-400 transition">Contact</a>
+        </nav>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p class="font-serif italic text-base text-slate-300">“Still learning. Still growing. Still becoming.”</p>
+        <div class="flex items-center gap-4">
+          <span>© <span id="copyright-year"></span> Ahnaf Tahmid. All rights reserved.</span>
+          <a href="#top" class="px-3 py-1.5 rounded-md border border-champagne-400/30 text-champagne-300 hover:bg-champagne-400 hover:text-midnight transition">
+            Back to Top ↑
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ACCESSIBLE FULLSCREEN LIGHTBOX MODAL -->
+  <div id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" class="fixed inset-0 z-50 hidden bg-midnight/95 backdrop-blur-md flex items-center justify-center p-4">
+    <button id="lightbox-close" type="button" aria-label="Close image viewer" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-ocean-800 border border-champagne-400/40 text-white hover:bg-champagne-400 hover:text-midnight flex items-center justify-center transition focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne-400">
+      ✕
+    </button>
+
+    <button id="lightbox-prev" type="button" aria-label="Previous photograph" class="hidden sm:flex absolute left-5 w-10 h-10 rounded-full bg-ocean-800 border border-champagne-400/40 text-white hover:bg-champagne-400 hover:text-midnight items-center justify-center transition">
+      ‹
+    </button>
+
+    <div class="max-w-4xl w-full flex flex-col items-center">
+      <img id="lightbox-img" src="" alt="" class="max-h-[78vh] w-auto rounded-xl border border-champagne-400/30 shadow-2xl object-contain" />
+      <p id="lightbox-caption" class="mt-4 text-center text-sm sm:text-base text-slate-200 max-w-2xl"></p>
+    </div>
+
+    <button id="lightbox-next" type="button" aria-label="Next photograph" class="hidden sm:flex absolute right-5 w-10 h-10 rounded-full bg-ocean-800 border border-champagne-400/40 text-white hover:bg-champagne-400 hover:text-midnight items-center justify-center transition">
+      ›
+    </button>
+  </div>
+
+  <!-- MAINTAINABLE DATA & INTERACTIVITY SCRIPT -->
+  <script>
+    /**
+     * Centralized Portfolio Data Structure
+     * Easy to update with future achievements, contact handles, or personal photographs.
+     */
+    const PORTFOLIO_DATA = {
+      contact: {
+        phone: "01756393447",
+        instagramUrl: "https://www.instagram.com/vhn4f._?lqvp=YmEyZXczYmN1Y24w",
+        instagramHandle: "@vhn4f._"
+      },
+      gallery: [
+        {
+          src: "IMG-20261020-WA0151.jpg",
+          category: "Portraits",
+          title: "Portrait Against Terracotta Architecture",
+          caption: "Personal portrait of Ahnaf Tahmid — Student, Athlete, and Aspiring Marine Officer.",
+          alt: "Ahnaf Tahmid standing beside carved terracotta brickwork"
+        },
+        {
+          src: "IMG-20251224-WA0232.jpg",
+          category: "Football",
+          title: "Dusk Turf Match Play",
+          caption: "In possession on the pitch during a late-afternoon football session.",
+          alt: "Ahnaf Tahmid dribbling a football on an artificial turf field at sunset"
+        },
+        {
+          src: "IMG-20250225-WA0165.jpg",
+          category: "Achievements and medals",
+          title: "Senior Inter-house Champion & Gold Medalist",
+          caption: "Holding the championship trophy and gold medal with Team Tista at Rajshahi Cantonment Public School and College.",
+          alt: "Ahnaf Tahmid wearing a Team Tista jersey holding a gold medal and champion trophy"
+        },
+        {
+          src: "IMG-20241104-WA0325.jpg",
+          category: "Achievements and medals",
+          title: "Inter-Cantonment Football Championship",
+          caption: "Representing Rajshahi Cantonment Public School and College with the Inter-Cantonment Football Championship trophy.",
+          alt: "Ahnaf Tahmid in a blue RAJCPSC football jersey holding a championship trophy"
+        },
+        {
+          src: "IMG_20241123_210706_573.jpg",
+          category: "Achievements and medals",
+          title: "Junior Division Champion & Top Scorer",
+          caption: "Junior Division Inter-house Football Tournament Champion and Top Scorer at Paramount School and College (Class V).",
+          alt: "Younger Ahnaf Tahmid holding the Junior Division Football Champion trophy at Paramount School and College"
+        }
+      ]
+    };
+
+    document.addEventListener("DOMContentLoaded", () => {
+      // 1. Dynamic Copyright Year
+      document.getElementById("copyright-year").textContent = new Date().getFullYear();
+
+      // 2. Reading Progress Indicator
+      const progressBar = document.getElementById("reading-progress");
+      window.addEventListener("scroll", () => {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+        progressBar.style.width = `${Math.min(100, Math.max(0, pct))}%`;
+      }, { passive: true });
+
+      // 3. Mobile Navigation Toggle
+      const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const iconOpen = document.getElementById("menu-icon-open");
+      const iconClose = document.getElementById("menu-icon-close");
+
+      mobileMenuBtn.addEventListener("click", () => {
+        const isExpanded = mobileMenuBtn.getAttribute("aria-expanded") === "true";
+        mobileMenuBtn.setAttribute("aria-expanded", String(!isExpanded));
+        mobileMenu.classList.toggle("hidden");
+        iconOpen.classList.toggle("hidden");
+        iconClose.classList.toggle("hidden");
+      });
+
+      document.querySelectorAll(".mobile-nav-link").forEach(link => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+          mobileMenuBtn.setAttribute("aria-expanded", "false");
+          iconOpen.classList.remove("hidden");
+          iconClose.classList.add("hidden");
+        });
+      });
+
+      // 4. Progressive Disclosure Accordions (About Me & Education)
+      document.querySelectorAll(".accordion-toggle").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const targetId = btn.getAttribute("data-accordion-target");
+          const targetEl = document.getElementById(targetId);
+          const isOpen = targetEl.classList.toggle("open");
+          btn.setAttribute("aria-expanded", String(isOpen));
+          const icon = btn.querySelector(".toggle-icon");
+          if (icon) icon.style.transform = isOpen ? "rotate(180deg)" : "rotate(0deg)";
+        });
+      });
+
+      // 5. Achievements Category Filter
+      const achBtns = document.querySelectorAll(".ach-filter-btn");
+      const achCards = document.querySelectorAll(".ach-card");
+
+      achBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          const filter = btn.getAttribute("data-ach-filter");
+          achBtns.forEach(b => {
+            b.classList.remove("bg-champagne-400", "text-midnight");
+            b.classList.add("text-slate-300");
+            b.setAttribute("aria-selected", "false");
+          });
+          btn.classList.add("bg-champagne-400", "text-midnight");
+          btn.classList.remove("text-slate-300");
+          btn.setAttribute("aria-selected", "true");
+
+          achCards.forEach(card => {
+            const cat = card.getAttribute("data-ach-category");
+            if (filter === "all" || cat === filter) {
+              card.classList.remove("hidden");
+            } else {
+              card.classList.add("hidden");
+            }
+          });
+        });
+      });
+
+      // 6. Sports & Leadership Tabs
+      const sportBtns = document.querySelectorAll(".sport-tab-btn");
+      const sportPanels = document.querySelectorAll(".sport-panel");
+
+      sportBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          const tab = btn.getAttribute("data-sport-tab");
+          sportBtns.forEach(b => {
+            b.classList.remove("bg-champagne-400", "text-midnight");
+            b.classList.add("bg-ocean-900", "text-slate-300", "border", "border-champagne-400/20");
+            b.setAttribute("aria-selected", "false");
+          });
+          btn.classList.add("bg-champagne-400", "text-midnight");
+          btn.classList.remove("bg-ocean-900", "text-slate-300", "border", "border-champagne-400/20");
+          btn.setAttribute("aria-selected", "true");
+
+          sportPanels.forEach(panel => panel.classList.add("hidden"));
+          const activePanel = document.getElementById(`sport-panel-${tab}`);
+          if (activePanel) activePanel.classList.remove("hidden");
+        });
+      });
+
+      // 7. Render & Filter Interactive Gallery
+      const galleryGrid = document.getElementById("gallery-grid");
+      const galleryEmpty = document.getElementById("gallery-empty-state");
+      let currentFilteredGallery = [...PORTFOLIO_DATA.gallery];
+
+      function renderGallery(category = "all") {
+        currentFilteredGallery = category === "all"
+          ? [...PORTFOLIO_DATA.gallery]
+          : PORTFOLIO_DATA.gallery.filter(item => item.category === category);
+
+        galleryGrid.innerHTML = "";
+        if (currentFilteredGallery.length === 0) {
+          galleryEmpty.classList.remove("hidden");
+          return;
+        }
+        galleryEmpty.classList.add("hidden");
+
+        currentFilteredGallery.forEach((item, idx) => {
+          const card = document.createElement("figure");
+          card.className = "glass-card rounded-2xl overflow-hidden group cursor-pointer flex flex-col";
+          card.innerHTML = `
+            <div class="relative aspect-[4/3] bg-ocean-900 overflow-hidden">
+              <img
+                src="${item.src}"
+                alt="${item.alt}"
+                loading="lazy"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500"
+              />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-midnight/85 border border-champagne-400/30 text-champagne-300 font-mono text-[11px]">
+                ${item.category}
+              </span>
+            </div>
+            <figcaption class="p-4 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-lg font-bold text-white group-hover:text-champagne-300 transition">${item.title}</h3>
+                <p class="text-slate-400 text-xs mt-1 leading-relaxed">${item.caption}</p>
+              </div>
+              <span class="mt-3 text-[11px] font-mono text-champagne-400 uppercase tracking-wider">Click to Enlarge</span>
+            </figcaption>
+          `;
+          card.addEventListener("click", () => openLightboxByIndex(idx));
+          galleryGrid.appendChild(card);
+        });
+      }
+
+      renderGallery("all");
+
+      const galFilterBtns = document.querySelectorAll(".gal-filter-btn");
+      galFilterBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          const cat = btn.getAttribute("data-gal-filter");
+          galFilterBtns.forEach(b => {
+            b.classList.remove("bg-champagne-400", "text-midnight");
+            b.classList.add("bg-ocean-900", "text-slate-300", "border", "border-champagne-400/20");
+            b.setAttribute("aria-selected", "false");
+          });
+          btn.classList.add("bg-champagne-400", "text-midnight");
+          btn.classList.remove("bg-ocean-900", "text-slate-300", "border", "border-champagne-400/20");
+          btn.setAttribute("aria-selected", "true");
+          renderGallery(cat);
+        });
+      });
+
+      // 8. Copy Phone Number Helper
+      const copyPhoneBtn = document.getElementById("copy-phone-btn");
+      if (copyPhoneBtn) {
+        copyPhoneBtn.addEventListener("click", async () => {
+          const phone = copyPhoneBtn.getAttribute("data-phone");
+          try {
+            await navigator.clipboard.writeText(phone);
+            const originalText = copyPhoneBtn.textContent;
+            copyPhoneBtn.textContent = "Copied!";
+            copyPhoneBtn.classList.add("text-champagne-300", "border-champagne-400");
+            setTimeout(() => {
+              copyPhoneBtn.textContent = originalText;
+              copyPhoneBtn.classList.remove("text-champagne-300", "border-champagne-400");
+            }, 2000);
+          } catch (_) {
+            copyPhoneBtn.textContent = phone;
+          }
+        });
+      }
+
+      // 9. Lightbox Controls (Keyboard + Click Accessible)
+      const lightboxModal = document.getElementById("lightbox-modal");
+      const lightboxImg = document.getElementById("lightbox-img");
+      const lightboxCaption = document.getElementById("lightbox-caption");
+      const lightboxClose = document.getElementById("lightbox-close");
+      const lightboxPrev = document.getElementById("lightbox-prev");
+      const lightboxNext = document.getElementById("lightbox-next");
+      let activeLightboxIdx = 0;
+      let lastFocusedElement = null;
+
+      function showLightboxItem(src, caption, altText = "") {
+        lastFocusedElement = document.activeElement;
+        lightboxImg.src = src;
+        lightboxImg.alt = altText || caption;
+        lightboxCaption.textContent = caption;
+        lightboxModal.classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+        lightboxClose.focus();
+      }
+
+      function openLightboxByIndex(index) {
+        activeLightboxIdx = index;
+        const item = currentFilteredGallery[activeLightboxIdx];
+        if (!item) return;
+        lightboxPrev.classList.toggle("sm:hidden", currentFilteredGallery.length <= 1);
+        lightboxNext.classList.toggle("sm:hidden", currentFilteredGallery.length <= 1);
+        showLightboxItem(item.src, item.caption, item.alt);
+      }
+
+      function closeLightbox() {
+        lightboxModal.classList.add("hidden");
+        document.body.style.overflow = "";
+        if (lastFocusedElement) lastFocusedElement.focus();
+      }
+
+      document.querySelectorAll("[data-lightbox-src]").forEach(trigger => {
+        trigger.addEventListener("click", () => {
+          const src = trigger.getAttribute("data-lightbox-src");
+          const caption = trigger.getAttribute("data-lightbox-caption");
+          const foundIdx = currentFilteredGallery.findIndex(i => i.src === src);
+          if (foundIdx !== -1) {
+            openLightboxByIndex(foundIdx);
+          } else {
+            showLightboxItem(src, caption);
+          }
+        });
+      });
+
+      lightboxClose.addEventListener("click", closeLightbox);
+      lightboxModal.addEventListener("click", (e) => {
+        if (e.target === lightboxModal) closeLightbox();
+      });
+
+      lightboxPrev.addEventListener("click", () => {
+        if (currentFilteredGallery.length <= 1) return;
+        activeLightboxIdx = (activeLightboxIdx - 1 + currentFilteredGallery.length) % currentFilteredGallery.length;
+        openLightboxByIndex(activeLightboxIdx);
+      });
+
+      lightboxNext.addEventListener("click", () => {
+        if (currentFilteredGallery.length <= 1) return;
+        activeLightboxIdx = (activeLightboxIdx + 1) % currentFilteredGallery.length;
+        openLightboxByIndex(activeLightboxIdx);
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (lightboxModal.classList.contains("hidden")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowLeft") lightboxPrev.click();
+        if (e.key === "ArrowRight") lightboxNext.click();
+      });
+    });
+  </script>
+</body>
+</html>
